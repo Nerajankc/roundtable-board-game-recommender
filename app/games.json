@@ -1,0 +1,355 @@
+[
+  {
+    "id": "catan",
+    "title": "CATAN",
+    "description": "Trade resources and build settlements as your island network grows.",
+    "min_players": 3,
+    "max_players": 4,
+    "min_minutes": 60,
+    "max_minutes": 90,
+    "complexity": "Medium",
+    "tags": [
+      "strategy",
+      "family"
+    ],
+    "icon": "🌾",
+    "color": "#e9c08b",
+    "source_url": "https://www.catan.com/catan"
+  },
+  {
+    "id": "codenames",
+    "title": "Codenames",
+    "description": "Connect secret words with clever clues while avoiding the assassin.",
+    "min_players": 4,
+    "max_players": 8,
+    "min_minutes": 15,
+    "max_minutes": 15,
+    "complexity": "Light",
+    "tags": [
+      "party",
+      "word",
+      "deduction"
+    ],
+    "icon": "🕵️",
+    "color": "#e7ab98",
+    "source_url": "https://www.czechgames.com/games/codenames"
+  },
+  {
+    "id": "ticket-to-ride",
+    "title": "Ticket to Ride",
+    "description": "Collect train cards and connect cities across a railway map.",
+    "min_players": 2,
+    "max_players": 5,
+    "min_minutes": 30,
+    "max_minutes": 60,
+    "complexity": "Light",
+    "tags": [
+      "strategy",
+      "family",
+      "cards"
+    ],
+    "icon": "🚂",
+    "color": "#a8c5d2",
+    "source_url": "https://www.daysofwonder.com/game/ticket-to-ride/"
+  },
+  {
+    "id": "azul",
+    "title": "Azul",
+    "description": "Draft colorful tiles and arrange patterns on your personal mosaic.",
+    "min_players": 2,
+    "max_players": 4,
+    "min_minutes": 45,
+    "max_minutes": 45,
+    "complexity": "Medium",
+    "tags": [
+      "puzzle",
+      "strategy",
+      "family"
+    ],
+    "icon": "🔷",
+    "color": "#a8c5d2",
+    "source_url": "https://store.asmodee.com/products/azul"
+  },
+  {
+    "id": "dixit",
+    "title": "Dixit",
+    "description": "Invent imaginative clues and discover which illustrated card inspired them.",
+    "min_players": 3,
+    "max_players": 8,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Light",
+    "tags": [
+      "creative",
+      "party",
+      "family",
+      "cards"
+    ],
+    "icon": "🌙",
+    "color": "#c9b8df",
+    "source_url": "https://www.libellud.com/fr/game/dixit/"
+  },
+  {
+    "id": "sushi-go-party",
+    "title": "Sushi Go Party!",
+    "description": "Pass hands of sushi cards and collect delicious scoring combinations.",
+    "min_players": 2,
+    "max_players": 8,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Light",
+    "tags": [
+      "cards",
+      "family",
+      "strategy"
+    ],
+    "icon": "🍣",
+    "color": "#e7ab98",
+    "source_url": "https://gamewright.com/product/Sushi-Go-Party"
+  },
+  {
+    "id": "just-one",
+    "title": "Just One",
+    "description": "Help your teammate guess a word without repeating anyone else's clue.",
+    "min_players": 3,
+    "max_players": 7,
+    "min_minutes": 20,
+    "max_minutes": 20,
+    "complexity": "Light",
+    "tags": [
+      "cooperative",
+      "word",
+      "party"
+    ],
+    "icon": "💡",
+    "color": "#ddd09a",
+    "source_url": "https://www.rprod.com/en/games/just-one"
+  },
+  {
+    "id": "the-crew-journey",
+    "title": "The Crew: Journey to the Ends of the Earth",
+    "description": "Work together through card missions on a globe-spanning treasure hunt.",
+    "min_players": 3,
+    "max_players": 5,
+    "min_minutes": 20,
+    "max_minutes": 20,
+    "complexity": "Medium",
+    "tags": [
+      "cooperative",
+      "cards",
+      "strategy"
+    ],
+    "icon": "🧭",
+    "color": "#a8c5d2",
+    "source_url": "https://thamesandkosmos.com/products/the-crew-journey-to-the-ends-of-the-earth"
+  },
+  {
+    "id": "pandemic",
+    "title": "Pandemic",
+    "description": "Coordinate specialist roles to contain outbreaks and discover four cures.",
+    "min_players": 2,
+    "max_players": 4,
+    "min_minutes": 45,
+    "max_minutes": 45,
+    "complexity": "Medium",
+    "tags": [
+      "cooperative",
+      "strategy"
+    ],
+    "icon": "🌍",
+    "color": "#b7c9b1",
+    "source_url": "https://www.zmangames.com/game/pandemic/"
+  },
+  {
+    "id": "carcassonne",
+    "title": "Carcassonne",
+    "description": "Build a shared landscape and claim roads, cities, and fields.",
+    "min_players": 2,
+    "max_players": 5,
+    "min_minutes": 35,
+    "max_minutes": 35,
+    "complexity": "Light",
+    "tags": [
+      "strategy",
+      "puzzle",
+      "family"
+    ],
+    "icon": "🏰",
+    "color": "#b7c9b1",
+    "source_url": "https://www.hans-im-glueck.de/en/game/carcassonne/"
+  },
+  {
+    "id": "splendor",
+    "title": "Splendor",
+    "description": "Collect gems and acquire cards to grow your trading engine.",
+    "min_players": 2,
+    "max_players": 4,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Medium",
+    "tags": [
+      "strategy",
+      "cards",
+      "family"
+    ],
+    "icon": "💎",
+    "color": "#c9b8df",
+    "source_url": "https://www.spacecowboys-games.com/game/splendor/"
+  },
+  {
+    "id": "seven-wonders",
+    "title": "7 Wonders",
+    "description": "Draft cards to develop your ancient city through three ages.",
+    "min_players": 3,
+    "max_players": 7,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Medium",
+    "tags": [
+      "strategy",
+      "cards"
+    ],
+    "icon": "🏛️",
+    "color": "#e9c08b",
+    "source_url": "https://www.rprod.com/fr/press/7-wonders"
+  },
+  {
+    "id": "kingdomino",
+    "title": "Kingdomino",
+    "description": "Choose terrain dominoes and fit them into a compact royal domain.",
+    "min_players": 2,
+    "max_players": 4,
+    "min_minutes": 15,
+    "max_minutes": 15,
+    "complexity": "Light",
+    "tags": [
+      "puzzle",
+      "strategy",
+      "family"
+    ],
+    "icon": "👑",
+    "color": "#ddd09a",
+    "source_url": "https://www.blueorangegames.com/games/king-domino"
+  },
+  {
+    "id": "love-letter",
+    "title": "Love Letter",
+    "description": "Deduce hidden cards and use courtly allies to outlast rival suitors.",
+    "min_players": 2,
+    "max_players": 6,
+    "min_minutes": 20,
+    "max_minutes": 20,
+    "complexity": "Light",
+    "tags": [
+      "deduction",
+      "cards",
+      "strategy"
+    ],
+    "icon": "💌",
+    "color": "#e7ab98",
+    "source_url": "https://www.zmangames.com/game/love-letter/"
+  },
+  {
+    "id": "telestrations-12",
+    "title": "Telestrations: 12 Player (2nd Edition)",
+    "description": "Pass drawings and guesses around the table, then reveal the surprises.",
+    "min_players": 4,
+    "max_players": 12,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Light",
+    "tags": [
+      "creative",
+      "party",
+      "family"
+    ],
+    "icon": "✏️",
+    "color": "#ddd09a",
+    "source_url": "https://theop.games/products/telestrations-12-player-2nd-edition"
+  },
+  {
+    "id": "so-clover",
+    "title": "So Clover!",
+    "description": "Link pairs of words with clues your teammates can piece together.",
+    "min_players": 3,
+    "max_players": 6,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Light",
+    "tags": [
+      "cooperative",
+      "word",
+      "party"
+    ],
+    "icon": "🍀",
+    "color": "#b7c9b1",
+    "source_url": "https://www.rprod.com/en/games/so-clover"
+  },
+  {
+    "id": "skull",
+    "title": "Skull",
+    "description": "Bluff, bid, and reveal hidden discs without uncovering a skull.",
+    "min_players": 3,
+    "max_players": 6,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Light",
+    "tags": [
+      "party",
+      "deduction"
+    ],
+    "icon": "💀",
+    "color": "#e7ab98",
+    "source_url": "https://www.spacecowboys-games.com/game/skull/"
+  },
+  {
+    "id": "wingspan",
+    "title": "Wingspan",
+    "description": "Attract birds to your habitats and build chains of useful actions.",
+    "min_players": 1,
+    "max_players": 5,
+    "min_minutes": 40,
+    "max_minutes": 90,
+    "complexity": "Medium",
+    "tags": [
+      "strategy",
+      "cards"
+    ],
+    "icon": "🪶",
+    "color": "#b7c9b1",
+    "source_url": "https://store.stonemaiergames.com/products/wingspan"
+  },
+  {
+    "id": "scythe",
+    "title": "Scythe",
+    "description": "Expand your faction's economy and territory in an alternate-history landscape.",
+    "min_players": 1,
+    "max_players": 5,
+    "min_minutes": 115,
+    "max_minutes": 115,
+    "complexity": "Deep",
+    "tags": [
+      "strategy"
+    ],
+    "icon": "⚙️",
+    "color": "#c9b8df",
+    "source_url": "https://store.stonemaiergames.com/products/scythe"
+  },
+  {
+    "id": "fun-facts",
+    "title": "Fun Facts",
+    "description": "Guess how your friends' numerical answers compare in a cooperative challenge.",
+    "min_players": 4,
+    "max_players": 8,
+    "min_minutes": 30,
+    "max_minutes": 30,
+    "complexity": "Light",
+    "tags": [
+      "cooperative",
+      "party"
+    ],
+    "icon": "💬",
+    "color": "#a8c5d2",
+    "source_url": "https://www.rprod.com/en/games/fun-facts"
+  }
+]

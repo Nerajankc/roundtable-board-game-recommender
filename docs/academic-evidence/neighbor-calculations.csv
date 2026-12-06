@@ -1,0 +1,10 @@
+scenario,name,overlap,shared_game_ids,left_shared_mean,right_shared_mean,centered_product_sum,left_squared_sum,right_squared_sum,denominator,pearson,weight,reason,rating,overall_mean,candidate_eligible,weighted_deviation
+standard,Maya,4,A;B;C;D,3.0,3.0,6.0,8.0,6.0,6.928203230275509,0.8660254037844387,0.3849001794597505,positive_similarity,5,3.4,True,0.6158402871356009
+standard,Sam,4,A;B;C;D,3.0,3.75,6.0,8.0,4.75,6.164414002968976,0.9733285267845753,0.43259045634870014,positive_similarity,5,4.0,True,0.43259045634870014
+standard,Lee,4,A;B;C;D,3.0,3.0,-8.0,8.0,8.0,8.0,-1.0,0.0,non_positive_correlation,1,2.6,False,
+one_neighbor,Maya,4,A;B;C;D,3.0,3.0,6.0,8.0,6.0,6.928203230275509,0.8660254037844387,0.3849001794597505,positive_similarity,5,3.4,True,0.6158402871356009
+one_neighbor,Sam,4,A;B;C;D,3.0,3.75,6.0,8.0,4.75,6.164414002968976,0.9733285267845753,0.43259045634870014,positive_similarity,,3.75,False,
+one_neighbor,Lee,4,A;B;C;D,3.0,3.0,-8.0,8.0,8.0,8.0,-1.0,0.0,non_positive_correlation,1,2.6,False,
+avoid_dislikes,Maya,4,A;B;C;D,3.0,3.0,6.0,8.0,6.0,6.928203230275509,0.8660254037844387,0.3849001794597505,positive_similarity,5,3.4,True,0.6158402871356009
+avoid_dislikes,Sam,4,A;B;C;D,3.0,3.75,6.0,8.0,4.75,6.164414002968976,0.9733285267845753,0.43259045634870014,positive_similarity,5,4.0,True,0.43259045634870014
+avoid_dislikes,Lee,4,A;B;C;D,3.0,3.0,-8.0,8.0,8.0,8.0,-1.0,0.0,non_positive_correlation,1,2.6,False,

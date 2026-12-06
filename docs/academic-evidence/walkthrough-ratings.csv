@@ -1,0 +1,13 @@
+scenario,player,A,B,C,D,E
+standard,Alex,1,3,3,5,
+standard,Maya,1,4,3,4,5
+standard,Sam,2,4,4,5,5
+standard,Lee,5,3,3,1,1
+one_neighbor,Alex,1,3,3,5,
+one_neighbor,Maya,1,4,3,4,5
+one_neighbor,Sam,2,4,4,5,
+one_neighbor,Lee,5,3,3,1,1
+avoid_dislikes,Alex,1,3,3,5,
+avoid_dislikes,Maya,1,4,3,4,5
+avoid_dislikes,Sam,2,4,4,5,5
+avoid_dislikes,Lee,5,3,3,1,1

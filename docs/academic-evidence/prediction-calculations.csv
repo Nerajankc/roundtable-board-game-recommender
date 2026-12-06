@@ -1,0 +1,4 @@
+scenario,player,game_id,source,reason,user_mean,user_rating_count,qualifying_neighbor_count,used_neighbor_count,weight_sum,weighted_deviation_sum,raw_prediction,clamped_prediction,final_score,min_overlap,min_neighbors,max_neighbors,shrinkage
+standard,Alex,E,collaborative,supported_collaborative_prediction,3.0,4,2,2,0.8174906358084506,1.048430743484301,4.282498780487515,4.282498780487515,4.282499,3,2,20,5
+one_neighbor,Alex,E,unknown,insufficient_neighbors,3.0,4,1,0,,,,,,3,2,20,5
+avoid_dislikes,Alex,E,collaborative,supported_collaborative_prediction,3.0,4,2,2,0.8174906358084506,1.048430743484301,4.282498780487515,4.282498780487515,4.282499,3,2,20,5

@@ -1,0 +1,27 @@
+[
+  {
+    "file": "01-ratings-heatmap",
+    "title": "Synthetic walkthrough: 19 ratings and one unknown",
+    "description": "Gray cell is missing data, not a zero rating. Game E is estimated for Alex."
+  },
+  {
+    "file": "02-pearson-similarities",
+    "title": "Synthetic walkthrough: two neighbors agree with Alex",
+    "description": "Weights = correlation \u00d7 shared count / (shared count + 5). Negative correlation is excluded."
+  },
+  {
+    "file": "03-group-strong-matches",
+    "title": "Synthetic walkthrough: ranking separates known and estimated fans",
+    "description": "Order comes from the actual ranking rule. E beats D on mean after their earlier criteria tie."
+  },
+  {
+    "file": "04-evaluation-error-and-coverage",
+    "title": "Synthetic holdout: compare error and prediction coverage together",
+    "description": "Generation seed 20261121; split seed 42. Test ratings excluded from all training calculations."
+  },
+  {
+    "file": "05-predicted-vs-held-out",
+    "title": "Synthetic holdout: predicted ratings versus hidden test ratings",
+    "description": "Points may overlap; no jitter is added. Unsupported predictions are omitted and counted in coverage."
+  }
+]

@@ -1,0 +1,11 @@
+scenario,rank,game_id,fan_count,known_fan_count,estimated_fan_count,dislike_count,coverage,unknown_count,mean_score,preliminary
+standard,1,E,3,2,1,1,4,0,3.820625,False
+standard,2,D,3,3,0,1,4,0,3.75,False
+standard,3,B,2,2,0,0,4,0,3.5,False
+standard,4,C,1,1,0,0,4,0,3.25,False
+one_neighbor,1,D,3,3,0,1,4,0,3.75,False
+one_neighbor,2,B,2,2,0,0,4,0,3.5,False
+one_neighbor,3,C,1,1,0,0,4,0,3.25,False
+one_neighbor,4,E,1,1,0,1,2,2,3.0,True
+avoid_dislikes,1,B,2,2,0,0,4,0,3.5,False
+avoid_dislikes,2,C,1,1,0,0,4,0,3.25,False
